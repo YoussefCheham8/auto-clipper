@@ -1,0 +1,4 @@
+pywebview>=6.2
+pyinstaller>=6.22
+pillow>=10.0
+yt-dlp>=2026.11.23

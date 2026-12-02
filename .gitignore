@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Build output
+build/
+dist/
+*.spec.bak
+
+# Local settings / logs
+*.log
+settings.json
+.env
+
+# Private/downloaded media
+cookies.txt
+*.cookies
+downloads/
+AutoClipper_Clips/
+
+# Virtual environments
+.venv/
+venv/
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
