@@ -6,7 +6,7 @@ A Windows desktop app that finds the most exciting moments in a video automatica
 
 <img width="2560" height="1440" alt="C3apture" src="https://github.com/user-attachments/assets/9c65be86-11df-4da8-b306-35dbbb179259" />
 
-<img width="1254" height="254" alt="Couronne néon et bouton lecture" src="https://github.com/user-attachments/assets/591c4c47-d08f-4ef2-9bab-9ab3060928df" />
+<img width="720" height="720" alt="Couronne néon et bouton lecture" src="https://github.com/user-attachments/assets/591c4c47-d08f-4ef2-9bab-9ab3060928df" />
 
 
 ## What it does
